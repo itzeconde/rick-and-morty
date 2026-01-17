@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f6f8;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 200px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 12px rgba(232, 229, 229, 0.15);
+    transition: transform 0.25s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+}
+
+.card h2 {
+    margin: 10px;
+    font-size: 1rem;
+    color: #34495e;
+    text-align: center;
+}
+
+button{
+    width: 100%;
+    border: none;
+    background-color: rgb(20, 205, 20);
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
+button:hover{
+    box-shadow: 10px 5px 5px grey;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    
+    
+}
+
+.invisible{
+    display: none;
+}
+
+.search-bar{
+    width: 30%;
+    padding: 10px;
+    display: flex;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    
+}
+.search-bar button{
+    padding: 10px;
+    margin-left: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #3498db;
+    color: white;
+    font-weight: bold;
+}
